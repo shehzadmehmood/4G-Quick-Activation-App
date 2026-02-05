@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">4G Quick Activation App</string>
+    <string name="start_activation">Start 4G Activation</string>
+    <string name="sim_detected">SIM Detected</string>
+    <string name="no_sim">No SIM Card</string>
+    <string name="history_title">Activation History</string>
+    <string name="permission_rationale">This app needs Phone and Storage permissions to function.</string>
+    <string name="downloading">Downloading file...</string>
+    <string name="download_complete">Download Complete</string>
+    <string name="activation_done">4G is done now exit your SIM</string>
+    <string name="share_whatsapp">Share on WhatsApp</string>
+    <string name="default_dialer_prompt">Set as Default Dialer</string>
+</resources>
